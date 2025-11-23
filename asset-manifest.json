@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/web2-ali/static/css/main.5d1030e5.css",
+    "main.js": "/web2-ali/static/js/main.f453070b.js",
+    "static/js/787.28cb0dcd.chunk.js": "/web2-ali/static/js/787.28cb0dcd.chunk.js",
+    "static/media/Smart Watch.jpg": "/web2-ali/static/media/Smart Watch.87b1fd3fcb5b6a43c08d.jpg",
+    "static/media/images (3).jpeg": "/web2-ali/static/media/images (3).bbb7e1ac89a04ef1f7c2.jpeg",
+    "static/media/ugreen-gan-fast-charger.webp": "/web2-ali/static/media/ugreen-gan-fast-charger.268a954cc476d016bec3.webp",
+    "index.html": "/web2-ali/index.html",
+    "main.5d1030e5.css.map": "/web2-ali/static/css/main.5d1030e5.css.map",
+    "main.f453070b.js.map": "/web2-ali/static/js/main.f453070b.js.map",
+    "787.28cb0dcd.chunk.js.map": "/web2-ali/static/js/787.28cb0dcd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5d1030e5.css",
+    "static/js/main.f453070b.js"
+  ]
+}
